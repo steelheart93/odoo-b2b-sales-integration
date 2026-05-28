@@ -2,6 +2,8 @@ import json
 from odoo import http
 from odoo.http import request
 
+import utils.transport
+import utils.session
 class ExternalOrderController(http.Controller):
 
     @http.route('/api/orders', type='json', auth='public', methods=['POST'], csrf=False)
